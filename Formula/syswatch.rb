@@ -1,21 +1,21 @@
 class Syswatch < Formula
   desc "Single-host system diagnostics TUI — sibling to netwatch"
   homepage "https://github.com/matthart1983/syswatch"
-  version "0.14.8"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/matthart1983/syswatch/releases/download/v0.14.8/syswatch-macos-aarch64.tar.gz"
-      sha256 "a523fba88a0c998453117d153bf3cad89e9aed5a348d98abf5468292a4a23142"
+      url "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-macos-aarch64.tar.gz"
+      sha256 "3a90dff7e0f11b838e4860323c24b3d0baeda1478fa5bea4a86343f26f2050f5"
 
       def install
         bin.install "syswatch-macos-aarch64" => "syswatch"
       end
     end
     on_intel do
-      url "https://github.com/matthart1983/syswatch/releases/download/v0.14.8/syswatch-macos-x86_64.tar.gz"
-      sha256 "6e32486dff438880f43e20f73bafe6f8f179c6ca9a768e1171b434bfa53020bc"
+      url "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-macos-x86_64.tar.gz"
+      sha256 "3babcb40bfc4fd3b005a179bf8347d2f2a9a5ad9d51ffbf1e2e4dabfc38dfbd6"
 
       def install
         bin.install "syswatch-macos-x86_64" => "syswatch"
@@ -25,16 +25,16 @@ class Syswatch < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/matthart1983/syswatch/releases/download/v0.14.8/syswatch-linux-aarch64-static.tar.gz"
-      sha256 "af8b2845546beb3b5077d80492b47ad36bf2822db7bab80e7881b524dceb30f2"
+      url "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-linux-aarch64-static.tar.gz"
+      sha256 "b5debf92ed8590272ab03e47e2d57338bfa5d5352cf6ac981cb508dbdcda8531"
 
       def install
         bin.install "syswatch-linux-aarch64-static" => "syswatch"
       end
     end
     on_intel do
-      url "https://github.com/matthart1983/syswatch/releases/download/v0.14.8/syswatch-linux-x86_64-static.tar.gz"
-      sha256 "8a774a901fab3e812a111a895bd1efc3a105d10e0d1734d54acb36bad637f36a"
+      url "https://github.com/matthart1983/syswatch/releases/download/v0.15.0/syswatch-linux-x86_64-static.tar.gz"
+      sha256 "045d023f8cd7659e9cc13f1fade77cc4c2e05c873676237bf2bf739d30ee9670"
 
       def install
         bin.install "syswatch-linux-x86_64-static" => "syswatch"
